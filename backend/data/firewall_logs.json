@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": "2025-12-01T14:23:45Z",
+    "source_ip": "203.0.113.45",
+    "dest_ip": "192.168.1.10",
+    "dest_port": 80,
+    "protocol": "TCP",
+    "action": "ALLOW",
+    "rule_id": "FW-001"
+  },
+  {
+    "timestamp": "2025-12-01T14:24:12Z",
+    "source_ip": "198.51.100.77",
+    "dest_ip": "192.168.1.10",
+    "dest_port": 22,
+    "protocol": "TCP",
+    "action": "ALLOW",
+    "rule_id": "FW-002"
+  },
+  {
+    "timestamp": "2025-12-01T14:25:33Z",
+    "source_ip": "192.0.2.101",
+    "dest_ip": "192.168.1.11",
+    "dest_port": 3389,
+    "protocol": "TCP",
+    "action": "DENY",
+    "rule_id": "FW-003"
+  },
+  {
+    "timestamp": "2025-12-01T14:26:48Z",
+    "source_ip": "203.0.113.45",
+    "dest_ip": "192.168.1.10",
+    "dest_port": 443,
+    "protocol": "TCP",
+    "action": "ALLOW",
+    "rule_id": "FW-001"
+  },
+  {
+    "timestamp": "2025-12-01T14:28:19Z",
+    "source_ip": "198.51.100.88",
+    "dest_ip": "192.168.1.12",
+    "dest_port": 8080,
+    "protocol": "TCP",
+    "action": "ALLOW",
+    "rule_id": "FW-004"
+  }
+]

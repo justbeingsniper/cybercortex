@@ -1,0 +1,52 @@
+[
+  {
+    "cve_id": "CVE-2021-3156",
+    "description": "Heap-Based Buffer Overflow in Sudo (Baron Samedit)",
+    "cvss_score": 7.8,
+    "severity": "high",
+    "published_date": "2021-01-26",
+    "affected_software": ["sudo"],
+    "affected_versions": ["1.8.2 to 1.8.31p2", "1.9.0 to 1.9.5p1"],
+    "exploit_available": true
+  },
+  {
+    "cve_id": "CVE-2021-44228",
+    "description": "Apache Log4j2 Remote Code Execution (Log4Shell)",
+    "cvss_score": 10.0,
+    "severity": "critical",
+    "published_date": "2021-12-10",
+    "affected_software": ["log4j"],
+    "affected_versions": ["2.0-beta9 to 2.14.1"],
+    "exploit_available": true
+  },
+  {
+    "cve_id": "CVE-2022-0847",
+    "description": "Dirty Pipe - Linux Kernel Privilege Escalation",
+    "cvss_score": 7.8,
+    "severity": "high",
+    "published_date": "2022-03-07",
+    "affected_software": ["linux_kernel"],
+    "affected_versions": ["5.8 to 5.16.11", "5.10.102 to 5.15.25"],
+    "exploit_available": true
+  },
+  {
+    "cve_id": "CVE-2021-34527",
+    "description": "Windows Print Spooler Remote Code Execution (PrintNightmare)",
+    "cvss_score": 8.8,
+    "severity": "high",
+    "published_date": "2021-07-02",
+    "affected_software": ["windows"],
+    "affected_versions": ["Windows 10", "Windows Server 2019", "Windows Server 2016"],
+    "exploit_available": true
+  },
+  {
+    "cve_id": "CVE-2021-26855",
+    "description": "Microsoft Exchange Server Remote Code Execution (ProxyLogon)",
+    "cvss_score": 9.8,
+    "severity": "critical",
+    "published_date": "2021-03-02",
+    "affected_software": ["microsoft_exchange"],
+    "affected_versions": ["Exchange Server 2013", "2016", "2019"],
+    "exploit_available": true
+  }
+]

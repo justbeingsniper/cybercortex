@@ -1,0 +1,47 @@
+{
+  "network_name": "corporate_network",
+  "hosts": [
+    {
+      "host_id": "host_001",
+      "ip": "192.168.1.10",
+      "hostname": "web-server-01",
+      "os": "Ubuntu 20.04",
+      "services": ["nginx", "ssh", "mysql"],
+      "vulnerabilities": ["CVE-2021-3156", "CVE-2021-44228"]
+    },
+    {
+      "host_id": "host_002",
+      "ip": "192.168.1.11",
+      "hostname": "db-server-01",
+      "os": "CentOS 8",
+      "services": ["postgresql", "ssh"],
+      "vulnerabilities": ["CVE-2021-3156"]
+    },
+    {
+      "host_id": "host_003",
+      "ip": "192.168.1.12",
+      "hostname": "app-server-01",
+      "os": "Ubuntu 22.04",
+      "services": ["apache2", "ssh", "redis"],
+      "vulnerabilities": ["CVE-2022-0847"]
+    },
+    {
+      "host_id": "host_004",
+      "ip": "192.168.1.20",
+      "hostname": "workstation-01",
+      "os": "Windows 10",
+      "services": ["smb", "rdp"],
+      "vulnerabilities": ["CVE-2021-34527"]
+    }
+  ],
+  "network_segments": [
+    {
+      "segment_id": "dmz",
+      "hosts": ["host_001"]
+    },
+    {
+      "segment_id": "internal",
+      "hosts": ["host_002", "host_003", "host_004"]
+    }
+  ]
+}

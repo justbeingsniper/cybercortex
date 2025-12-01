@@ -1,0 +1,57 @@
+[
+  {
+    "indicator_id": "TI-001",
+    "type": "ip",
+    "value": "185.220.101.42",
+    "threat_type": "c2_server",
+    "confidence": 0.95,
+    "first_seen": "2025-11-15",
+    "last_seen": "2025-12-01",
+    "source": "abuse.ch",
+    "description": "Known Command & Control server for APT28"
+  },
+  {
+    "indicator_id": "TI-002",
+    "type": "domain",
+    "value": "malicious.com",
+    "threat_type": "malware_distribution",
+    "confidence": 0.88,
+    "first_seen": "2025-11-20",
+    "last_seen": "2025-11-30",
+    "source": "VirusTotal",
+    "description": "Domain hosting ransomware payloads"
+  },
+  {
+    "indicator_id": "TI-003",
+    "type": "hash",
+    "value": "44d88612fea8a8f36de82e1278abb02f",
+    "threat_type": "malware",
+    "confidence": 0.99,
+    "first_seen": "2025-10-10",
+    "last_seen": "2025-11-25",
+    "source": "AlienVault OTX",
+    "description": "EICAR test file signature"
+  },
+  {
+    "indicator_id": "TI-004",
+    "type": "ip",
+    "value": "198.51.100.77",
+    "threat_type": "brute_force",
+    "confidence": 0.72,
+    "first_seen": "2025-11-28",
+    "last_seen": "2025-12-01",
+    "source": "Shodan",
+    "description": "IP associated with SSH brute force attacks"
+  },
+  {
+    "indicator_id": "TI-005",
+    "type": "url",
+    "value": "http://phishing-site.net/login",
+    "threat_type": "phishing",
+    "confidence": 0.91,
+    "first_seen": "2025-11-22",
+    "last_seen": "2025-11-29",
+    "source": "PhishTank",
+    "description": "Credential harvesting phishing page"
+  }
+]
